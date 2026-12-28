@@ -123,10 +123,10 @@ I'm an **AI/ML Engineer and Full-Stack Developer** who builds end-to-end, produc
 
 | Metric | Value |
 |---|---:|
-| 📦 Public Repositories | **104** |
+| 📦 Public Repositories | **105** |
 | ⭐ Stars Received | **3** |
 | 🍴 Forks Received | **0** |
-| 🔥 Contributions (Last Year) | **398** |
+| 🔥 Contributions (Last Year) | **401** |
 
 ### ⭐ Top Starred Repositories
 
@@ -142,14 +142,14 @@ I'm an **AI/ML Engineer and Full-Stack Developer** who builds end-to-end, produc
 
 | Language | Share |
 |---|---:|
-| Jupyter Notebook | 91.4% |
+| Jupyter Notebook | 91.2% |
 | JavaScript | 1.9% |
 | C | 1.8% |
 | Tcl | 1.6% |
-| TypeScript | 1.3% |
+| TypeScript | 1.5% |
 | Python | 1.2% |
 
-**🔥 398 contributions in the last year**
+**🔥 401 contributions in the last year**
 
 _Last updated automatically by `scripts/generate_stats.py` via GitHub Actions._
 <!--STATS:END-->
